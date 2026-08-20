@@ -1,0 +1,6 @@
+numpy>=1.24
+pyvista>=0.43
+pywin32>=306
+matplotlib>=3.7
+opencv-python>=4.8
+gmsh>=4.12
